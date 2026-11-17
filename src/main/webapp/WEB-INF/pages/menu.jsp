@@ -34,6 +34,9 @@
                     <li class="nav-item">
                         <a class="nav-link" href="${pageContext.request.contextPath}/Login">Login</a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="${pageContext.request.contextPath}/Users">Users</a>
+                    </li>
                 </ul>
             </div>
         </div>
