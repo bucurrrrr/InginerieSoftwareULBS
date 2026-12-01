@@ -39,4 +39,12 @@ public class Car {
     public String getParkingSpot() {
         return parkingSpot;
     }
+    public void setLicensePlate(String licensePlate) {
+        this.licensePlate = licensePlate;
+    }
+
+    public void setParkingSpot(String parkingSpot) {
+        this.parkingSpot = parkingSpot;
+    }
+
 }

@@ -15,5 +15,6 @@
 <footer class="bg-dark text-light text-center py-3 mt-auto">
     &copy; <%= java.time.Year.now() %> Bucur Ioan Alexandru
 </footer>
+<script src="${pageContext.request.contextPath}/scripts/form-validation.js"></script>
 </body>
 </html>
