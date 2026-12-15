@@ -1,6 +1,9 @@
 package com.parking.parkinglot.entities;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -8,7 +11,10 @@ import java.util.List;
 @Entity
 @Table(name = "users")
 public class User {
-    @Column(name = "username")
+    @NotBlank
+    @Size(min = 3, max = 100)
+    @Basic
+    @Column(name = "username", unique = true, nullable = false, length = 100)
     private String username;
 
     @OneToMany(mappedBy = "owner", orphanRemoval = true)
@@ -30,9 +36,12 @@ public class User {
         this.password = password;
     }
 
-    @Column(name = "email", length = 100)
+    @NotBlank
+    @Email
+    @Column(name = "email", unique = true, nullable = false, length = 100)
     private String email;
 
+    @NotBlank
     @Column(name = "password", length = 255)
     private String password;
 
